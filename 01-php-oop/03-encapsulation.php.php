@@ -1,6 +1,6 @@
 <?php
 
-$title = '02-object-identit';
+$title = 'encapsulation';
 
 //Propiedades Public, Private y protected.
 
