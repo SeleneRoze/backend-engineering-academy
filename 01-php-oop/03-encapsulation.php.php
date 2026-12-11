@@ -6,9 +6,16 @@ $title = '02-object-identit';
 
  Class automovil
 { 
+//el atributo público  : public, podemos acceder a él desde cualquier lugar .
+// dentro de clases que hereden esta clase o fuera de la clase 
 
 public String $marca ;
 public String $modelo;
+
+//protected: podemos acceder desde la clase que los define y desde clases
+//que hereden esta clase
+
+//private: unicamente se puede acceder desde esta clase.
 
 private string $color = 'blanco';    
 
